@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Python Course Overview",
+        "description": "An introductory course covering Python basics and best practices.",
+        "instructor": "Alice Smith",
+        "duration": "4 weeks",
+        "url": "https://example.com/python-course"
+    },
+    {
+        "title": "Data Science Fundamentals",
+        "description": "Learn data manipulation, visualization, and machine learning fundamentals.",
+        "instructor": "Bob Johnson",
+        "duration": "6 weeks",
+        "url": "https://example.com/data-science"
+    },
+    {
+        "title": "Advanced Machine Learning",
+        "description": "Deep dive into neural networks, CNNs, RNNs, and GANs.",
+        "instructor": "Carol Lee",
+        "duration": "8 weeks",
+        "url": "https://example.com/advanced-ml"
+    }
+]
